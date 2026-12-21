@@ -26,7 +26,7 @@ export default function Home() {
            <td>2025/2/25</td>
          </tr>
          <tr>
-           <td>shun</td>
+           <td>河瀬　峻征</td>
            <td>2026/12/21</td>
          </tr>
        </table>      
